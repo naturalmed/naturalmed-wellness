@@ -14,9 +14,9 @@ Crises de espirros, nariz entupido ou a pingar, olhos com comichão, uma irrita�
 
 Na medicina chinesa, o corpo é protegido pelo Wei Qi — muitas vezes traduzido como "Qi defensivo" —, que circula à superfície e guarda as aberturas do corpo, sobretudo o nariz e os olhos. O Wei Qi é governado pelo Pulmão, alimentado pelo Baço através da alimentação e da digestão, e tem raiz no Rim. Quando esta camada defensiva está forte, o corpo enfrenta o pólen, o pó ou uma mudança de tempo sem reagir em excesso. Quando está fraca ou desequilibrada, as influências externas — descritas como "Vento", muitas vezes combinado com Frio ou Calor — entram com facilidade, e o nariz, os olhos e a garganta reagem.
 
-Quando o Qi correto é forte por dentro, as influências patogénicas não conseguem instalar-se.
-
-Parafraseado do Huangdi Neijing (Suwen, capítulo 72)
+> Quando o Qi correto é forte por dentro, as influências patogénicas não conseguem instalar-se.
+>
+> Parafraseado do Huangdi Neijing (Suwen, capítulo 72)
 
 É por isso que a medicina chinesa olha para além dos espirros. Duas pessoas com a mesma rinite alérgica podem ter razões muito diferentes para ela — uma com uma camada defensiva fraca, outra com uma digestão que produz demasiado muco — e precisam de tratamentos diferentes. É também por isso que o inverno é importante: fortalecer o Pulmão, o Baço e o Rim nos meses frios é a forma tradicional de preparar a primavera, em vez de reagir só quando ela chega.
 
