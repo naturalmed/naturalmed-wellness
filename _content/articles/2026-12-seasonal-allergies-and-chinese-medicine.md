@@ -14,9 +14,9 @@ Sneezing fits, a blocked or streaming nose, itchy eyes, a tickle in the throat t
 
 In Chinese medicine, the body is protected by Wei Qi — often translated as "defensive Qi" — which circulates at the surface and guards the openings of the body, the nose and eyes above all. Wei Qi is governed by the Lung, nourished by the Spleen through food and digestion, and rooted in the Kidney. When this defensive layer is strong, the body meets pollen, dust or a change in the weather without overreacting. When it is weak or unsettled, external influences — described as "Wind", often combined with Cold or Heat — get through easily, and the nose, eyes and throat react.
 
-When the upright Qi is strong within, pathogenic influences cannot take hold.
-
-Paraphrased from the Huangdi Neijing (Suwen, chapter 72)
+> When the upright Qi is strong within, pathogenic influences cannot take hold.
+>
+> Paraphrased from the Huangdi Neijing (Suwen, chapter 72)
 
 This is why Chinese medicine looks beyond the sneezing itself. Two people with the same hay fever can have very different reasons for it — one with a weak defensive layer, another with a digestion that produces too much mucus — and they need different treatment. It is also why winter matters: building up the Lung, Spleen and Kidney in the cold months is the traditional way of preparing for the spring season, rather than only reacting once it arrives.
 
